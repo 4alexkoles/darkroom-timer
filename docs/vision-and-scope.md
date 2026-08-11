@@ -328,26 +328,7 @@ The result should be a polished standalone enlarger timer.
 
 ---
 
-## Stage 2 — Print Definitions and Multiple Sequences
-
-The second stage introduces reusable print structures.
-
-Scope may include:
-
-- Negative identification
-- Print Definitions
-- Multiple Exposure Sequences
-- Classic Printing workflow
-- Initial Split-Grade workflow
-- Sequence ordering
-- Regional exposure instructions
-- Reuse and revision of existing Print Definitions
-
-The result should allow a complete printing method to be stored and executed.
-
----
-
-## Stage 3 — Test Strip Workflows
+## Stage 2 — Test Strip Workflows
 
 The third stage supports systematic Base Exposure selection.
 
@@ -366,7 +347,7 @@ The result should integrate test-strip creation with the normal printing workflo
 
 ---
 
-## Stage 4 — Enlarger Control
+## Stage 3 — Enlarger Control
 
 The fourth stage introduces external hardware integration.
 
@@ -384,6 +365,25 @@ Scope may include:
 - Timing calibration
 
 Manual operation must remain available when no controller is configured.
+
+---
+
+## Stage 4 — Print Definitions and Multiple Sequences
+
+The second stage introduces reusable print structures.
+
+Scope may include:
+
+- Negative identification
+- Print Definitions
+- Multiple Exposure Sequences
+- Classic Printing workflow
+- Initial Split-Grade workflow
+- Sequence ordering
+- Regional exposure instructions
+- Reuse and revision of existing Print Definitions
+
+The result should allow a complete printing method to be stored and executed.
 
 ---
 
